@@ -14,11 +14,15 @@ Ice Lee 的中英双语女装设计简历与作品集网站。
 
 ## 自动部署
 
-`.github/workflows/deploy.yml` 会在 `main` 分支更新时部署到 Cloudflare Pages。
-仓库需要设置以下 Actions secrets：
+在 Cloudflare Pages 控制台选择 **Connect to Git / 连接到 Git**，连接
+`huizhi0529-boop/ICELI` 仓库。部署设置：
 
-- `CLOUDFLARE_API_TOKEN`
-- `CLOUDFLARE_ACCOUNT_ID`
+- Production branch：`main`
+- Framework preset：`None`
+- Build command：留空
+- Build output directory：`/`
+
+连接完成后，Cloudflare Pages 会在 `main` 分支更新时自动部署。
 
 ## 当前内容
 
