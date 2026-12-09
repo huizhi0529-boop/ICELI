@@ -12,6 +12,12 @@ if ! "$ice_gh_bin" auth status; then
 fi
 
 "$ice_gh_bin" auth setup-git
+git fetch origin main
+
+if ! git merge-base --is-ancestor origin/main main; then
+  git merge +    --allow-unrelated-histories +    --strategy=ours +    origin/main +    -m "Merge existing GitHub repository history"
+fi
+
 git push -u origin main
 
 echo
