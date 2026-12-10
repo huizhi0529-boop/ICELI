@@ -7,10 +7,10 @@ Ice Lee 的中英双语女装设计简历与作品集网站。
 这是纯静态站点，无需安装依赖或运行构建命令。
 
 - Build command：留空
-- Build output directory：`/`
+- Build output directory：`public`
 - Production branch：`main`
 
-部署入口文件为仓库根目录的 `index.html`。
+部署入口文件为 `public/index.html`。
 
 ## 自动部署
 
@@ -20,7 +20,7 @@ Ice Lee 的中英双语女装设计简历与作品集网站。
 - Production branch：`main`
 - Framework preset：`None`
 - Build command：留空
-- Build output directory：`/`
+- Build output directory：`public`
 
 连接完成后，Cloudflare Pages 会在 `main` 分支更新时自动部署。
 
